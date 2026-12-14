@@ -55,6 +55,17 @@ Repeated testing produced consistent results.
 | Authentication token | Not returned | Not returned |
 | Response body length | 76 bytes | 88 bytes |
 
+
+### Evidence 1: Existing account with incorrect password
+
+![Existing account login response](evidence/Screenshot_2026-12-14_04-58-55.png)
+
+### Evidence 2: Nonexistent email address
+
+![Nonexistent account login response](evidence/Screenshot_2026-12-14_04-59-56.png)
+
+
+
 The responses consistently revealed whether the submitted email address belonged to an existing account.
 
 ## 5. Security Impact
