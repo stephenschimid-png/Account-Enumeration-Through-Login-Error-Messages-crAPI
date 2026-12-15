@@ -56,11 +56,11 @@ Repeated testing produced consistent results.
 | Response body length | 76 bytes | 88 bytes |
 
 
-### Evidence 1: Existing account with incorrect password
+### Evidence 1: Nonexistent email address
 
 ![Existing account login response](evidence/Screenshot_2026-12-14_04-58-55.png)
 
-### Evidence 2: Nonexistent email address
+### Evidence 2: Existing account with incorrect Email
 
 ![Nonexistent account login response](evidence/Screenshot_2026-12-14_04-59-56.png)
 
